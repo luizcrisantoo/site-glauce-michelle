@@ -1,0 +1,9 @@
+/* Paleta da Glauce: azul e verde-oliva das artes */
+:root {
+  --brand: #2f5aa8; --brand-strong: #274c8d; --brand-deep: #1f3b6f; --gold: #eef0dc; --accent: #8da4cf; --wine: #0d192f; --wine-deep: #091222;
+  --bg-1: #fcfcf9; --bg-2: #f7f8ef; --bg-3: #f1f3e3; --bg-4: #274c8d; --bg-5: #23437c; --bg-6: #1f3b6f; --bg-7: #182d54;
+  --text: #1d242f; --text-muted: #4c566a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f4e6; --line: #f6f8ee;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
